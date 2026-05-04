@@ -3,3 +3,5 @@ def somme(a,b):
     return s
 
 
+def afficher():
+    print("add")
