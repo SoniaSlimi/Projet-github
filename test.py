@@ -3,5 +3,3 @@ def somme(a,b):
     return s
 
 
-def affichage():
-    print("sonia")
